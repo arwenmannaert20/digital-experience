@@ -7,6 +7,16 @@ body
     background-image: url('../images/perkament.jpg');
     background-position: center;
     background-size: cover;
+    color: #4f5448;
+    font-weight: 400;
+    font-style: Arima Madurai;
+    font-family: cursive;
+}
+h1
+{
+    color: #850001;
+    font-style: Cinzel Decorative;
+    font-family: cursive;
 }
 
 .container
@@ -20,4 +30,9 @@ body
 {
     color: #a96657;
     font-weight: 300;
+}
+.green
+{
+    color: #768a55;
+    font-weight: 700;
 }
